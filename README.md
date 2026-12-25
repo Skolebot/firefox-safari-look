@@ -19,6 +19,18 @@ You need Windows 11 and Firefox from [firefox.com](https://www.firefox.com), not
 
 Close Firefox and double-click `remove.bat`.
 
+## The Mac font (optional)
+
+The skin works without it. With Apple's San Francisco font installed, it uses that by itself. The font isn't in here, because it's Apple's.
+
+1. Download **SF Pro** from [developer.apple.com/fonts](https://developer.apple.com/fonts).
+2. It's a Mac file (`.dmg`). Open it with [7-Zip](https://www.7-zip.org): right-click it, then **7-Zip** > **Open archive**.
+3. Keep double-clicking what's inside (a folder, a `.pkg`, a `Payload`) until you see a list of fonts.
+4. Drag all the fonts to a folder. Select them, right-click and choose **Install**.
+5. Restart Firefox.
+
+Read Apple's licence on that page first: it only allows the font for designing and making apps for Apple's own systems.
+
 ## What it does to your PC
 
 - Puts a `chrome` folder and a `user.js` in your Firefox profile. If you had your own, they're kept, with `before-safari` in their names.
@@ -29,7 +41,7 @@ Close Firefox and double-click `remove.bat`.
 
 ## Good to know
 
-- It looks closest to a Mac with Apple's San Francisco font installed. It isn't in here, because it's Apple's. Without it, Windows' own font is used.
+- It looks closest to a Mac with Apple's San Francisco font installed ([how to get it](#the-mac-font-optional)). Without it, Windows' own font is used.
 - A big Firefox update can break parts of the look. `remove.bat` always takes it off.
 
 Not made by Mozilla or Apple. Menu icons: [Lucide](https://lucide.dev), see [`icons-licence.txt`](chrome/goldengate/icons-licence.txt).
